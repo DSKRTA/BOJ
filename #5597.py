@@ -1,0 +1,6 @@
+full_student = set(i for i in range(1, 31))
+submitted_student = set(int(input()) for _ in range(28))
+japatda = sorted(full_student - submitted_student)
+japatda = list(japatda)
+print(japatda[0])
+print(japatda[1])
